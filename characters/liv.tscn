@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dtjcbpxi7v6ty"]
+
+[ext_resource type="Script" uid="uid://fu26sws0fatr" path="res://scripts/liv.gd" id="1_3um7q"]
+[ext_resource type="Texture2D" uid="uid://cyspuaun68jkh" path="res://assets/Liv.png" id="2_3um7q"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3um7q"]
+radius = 25.0
+height = 100.0
+
+[node name="Liv" type="CharacterBody2D" unique_id=1542851913]
+script = ExtResource("1_3um7q")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1645235698]
+position = Vector2(-7.999999, -0.99999905)
+scale = Vector2(5.4375, 5.4375)
+texture = ExtResource("2_3um7q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1934015947]
+position = Vector2(0, 10)
+shape = SubResource("CapsuleShape2D_3um7q")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=955400566]

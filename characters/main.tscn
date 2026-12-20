@@ -1,0 +1,94 @@
+[gd_scene format=4 uid="uid://be5kwfqttw2vd"]
+
+[ext_resource type="Texture2D" uid="uid://b13jupwwdrowb" path="res://icon.svg" id="1_cnx7n"]
+[ext_resource type="PackedScene" uid="uid://dtjcbpxi7v6ty" path="res://characters/liv.tscn" id="2_i5kkt"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_28t62"]
+texture = ExtResource("1_cnx7n")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:3/0 = 0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:3/0 = 0
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_tgk34"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_28t62")
+
+[node name="main" type="Node2D" unique_id=1681350279]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=808593727]
+scale = Vector2(3, 3)
+tile_map_data = PackedByteArray("AAAAAAwAAAAEAAIAAAABAAwAAAAEAAIAAAACAAwAAAAEAAIAAAADAAwAAAAEAAIAAAAEAAwAAAAEAAIAAAAFAAwAAAAEAAIAAAAGAAwAAAAEAAIAAAAHAAwAAAAEAAIAAAAIAAwAAAAEAAIAAAAJAAwAAAAEAAIAAAAKAAwAAAAEAAIAAAALAAwAAAAEAAIAAAAMAAwAAAAEAAIAAAANAAwAAAAEAAIAAAAOAAwAAAAEAAIAAAAPAAwAAAAEAAIAAAAQAAwAAAAEAAIAAAARAAwAAAAEAAIAAAASAAwAAAAEAAIAAAATAAwAAAAEAAIAAAAUAAwAAAAEAAIAAAAVAAwAAAAEAAIAAAAWAAwAAAAEAAIAAAAXAAwAAAAEAAIAAAAXAA0AAAAEAAIAAAAWAA0AAAAEAAIAAAAVAA0AAAAEAAIAAAAUAA0AAAAEAAIAAAATAA0AAAAEAAIAAAASAA0AAAAEAAIAAAARAA0AAAAEAAIAAAAQAA0AAAAEAAIAAAAPAA0AAAAEAAIAAAAOAA0AAAAEAAIAAAANAA0AAAAEAAIAAAAMAA0AAAAEAAIAAAALAA0AAAAEAAIAAAAKAA0AAAAEAAIAAAAJAA0AAAAEAAIAAAAIAA0AAAAEAAIAAAAHAA0AAAAEAAIAAAAGAA0AAAAEAAIAAAACAA0AAAAEAAIAAAABAA0AAAAEAAIAAAAAAA0AAAAEAAIAAAADAA0AAAAEAAIAAAAEAA0AAAAEAAIAAAAFAA0AAAAEAAIAAAA=")
+tile_set = SubResource("TileSet_tgk34")
+
+[node name="Liv" parent="." unique_id=1542851913 instance=ExtResource("2_i5kkt")]
+position = Vector2(192, 190)
