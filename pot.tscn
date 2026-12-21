@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cmncxi442x0q1"]
+
+[ext_resource type="Script" uid="uid://chmb7ig5ll4jf" path="res://pot.gd" id="1_0x0id"]
+[ext_resource type="Texture2D" uid="uid://cowu5txdw2y2b" path="res://assets/vase.png" id="1_tpmvx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0x0id"]
+size = Vector2(66, 75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mpq5e"]
+size = Vector2(57, 68.5)
+
+[node name="Pot" type="RigidBody2D" unique_id=1138561683]
+script = ExtResource("1_0x0id")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=93490626]
+position = Vector2(0, 2.5)
+shape = SubResource("RectangleShape2D_0x0id")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=143451588]
+position = Vector2(3.8146973e-06, 3.8146973e-06)
+scale = Vector2(5, 5)
+texture = ExtResource("1_tpmvx")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1984847245]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=2035973878]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_mpq5e")
+
+[connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]

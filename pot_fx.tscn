@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bm0djtvx6rpmp"]
+
+[ext_resource type="Script" uid="uid://dbu48b6iwfryx" path="res://pot_fx.gd" id="1_kj5j2"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_pdhyf"]
+particle_flag_disable_z = true
+spread = 180.0
+initial_velocity_min = 168.42
+initial_velocity_max = 473.68
+gravity = Vector3(0, 98, 0)
+scale_min = 0.0
+scale_max = 10.5199995
+
+[node name="PotFx" type="GPUParticles2D" unique_id=462616299]
+emitting = false
+one_shot = true
+explosiveness = 1.0
+randomness = 1.0
+process_material = SubResource("ParticleProcessMaterial_pdhyf")
+script = ExtResource("1_kj5j2")

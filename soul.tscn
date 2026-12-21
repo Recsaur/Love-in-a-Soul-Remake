@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://cpmsmrw36ltka"]
+
+[ext_resource type="Script" uid="uid://c7fxfl6yb1i10" path="res://soul.gd" id="1_6se05"]
+[ext_resource type="Texture2D" uid="uid://c487deh1pc1bk" path="res://assets/Soul/Soul1.png" id="1_s2715"]
+[ext_resource type="Texture2D" uid="uid://5h8r2pxyyf5e" path="res://assets/Soul/Soul2.png" id="2_6se05"]
+[ext_resource type="Texture2D" uid="uid://c4jn2pncanveg" path="res://assets/Soul/Soul3.png" id="3_77m7w"]
+[ext_resource type="Texture2D" uid="uid://drm4f3njeqfm" path="res://assets/Soul/Soul4.png" id="4_1r0f8"]
+[ext_resource type="Texture2D" uid="uid://m37jyp0b6n6q" path="res://assets/Soul/Soul5.png" id="5_ifvmp"]
+[ext_resource type="Texture2D" uid="uid://l3w3i2qy35c8" path="res://assets/Soul/Soul6.png" id="6_idcbm"]
+[ext_resource type="Texture2D" uid="uid://doampi48qv72e" path="res://assets/Soul/Soul7.png" id="7_ys4uh"]
+[ext_resource type="Texture2D" uid="uid://boqhmpupnedo6" path="res://assets/Soul/Soul8.png" id="8_s1ufe"]
+[ext_resource type="Texture2D" uid="uid://bmgq2hsvv3rau" path="res://assets/Soul/Soul9.png" id="9_wv3kc"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wsjoo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_s2715")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_6se05")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_77m7w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1r0f8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ifvmp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_idcbm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ys4uh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_s1ufe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_wv3kc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_s1ufe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ys4uh")
+}],
+"loop": false,
+"name": &"Spawn",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_idcbm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ys4uh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_s1ufe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_wv3kc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_s1ufe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ys4uh")
+}],
+"loop": true,
+"name": &"Stay",
+"speed": 8.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ixq3o"]
+radius = 27.018513
+
+[node name="Soul" type="Area2D" unique_id=1979777212]
+script = ExtResource("1_6se05")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1465205415]
+modulate = Color(1, 1, 1, 0.54901963)
+position = Vector2(0, -52)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_wsjoo")
+animation = &"Spawn"
+frame = 10
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=836514170]
+position = Vector2(5, -64)
+shape = SubResource("CircleShape2D_ixq3o")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
