@@ -29,6 +29,8 @@
 [ext_resource type="Texture2D" uid="uid://co5hfbrgsvmhw" path="res://assets/Walk/Liv - Walk9.png" id="18_ouhni"]
 [ext_resource type="Texture2D" uid="uid://cnkceikloha6" path="res://assets/Walk/Liv - Walk10.png" id="19_ac5sy"]
 [ext_resource type="Texture2D" uid="uid://bbb0avk7cftyc" path="res://assets/Walk/Liv - Walk11.png" id="20_4wqsd"]
+[ext_resource type="Texture2D" uid="uid://8c6ntgy8ams3" path="res://assets/light.png" id="30_6ueoj"]
+[ext_resource type="Texture2D" uid="uid://b13jupwwdrowb" path="res://icon.svg" id="30_cod3a"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3um7q"]
 radius = 32.0
@@ -136,9 +138,6 @@ animations = [{
 "speed": 12.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_idbto"]
-size = Vector2(45.20133, 105.96086)
-
 [node name="Liv" type="CharacterBody2D" unique_id=1542851913 groups=["Player"]]
 script = ExtResource("1_3um7q")
 
@@ -160,11 +159,11 @@ frame_progress = 1.0
 position = Vector2(7.947286e-08, 2.2666662)
 scale = Vector2(0.13333334, 0.13333334)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/Pivot/AttackArea" unique_id=2025718323]
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="Sprite2D/Pivot/AttackArea" unique_id=2062266262]
 position = Vector2(65, 5.9999986)
 rotation = 0.26179934
 scale = Vector2(0.99999976, 0.99999976)
-shape = SubResource("RectangleShape2D_idbto")
+polygon = PackedVector2Array(-64.28238, 57.60019, -85.657845, 12.599181, -96.21866, -38.405434, -54.48076, -95.14124, 20.362427, -101.73681, 22.60884, -54.71601, 27.203209, 16.522285, -1.9454613, 42.96762)
 disabled = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=955400566]
@@ -177,9 +176,25 @@ offset_right = 509.0
 offset_bottom = 289.0
 color = Color(0.0627451, 0.0627451, 0.0627451, 0.003921569)
 
-[node name="ProgressBar" type="ProgressBar" parent="." unique_id=841169746]
-offset_left = -477.0
-offset_top = -130.0
-offset_right = -403.0
-offset_bottom = 259.0
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=644906420]
+texture = ExtResource("30_6ueoj")
+texture_scale = 2.5
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1044949491]
+visible = false
+color = Color(0, 0, 0, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasModulate" unique_id=107572315]
+visible = false
+position = Vector2(-11, -59)
+scale = Vector2(12.0390625, 6.4492188)
+texture = ExtResource("30_cod3a")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1684145363]
+
+[node name="ProgressBar" type="ProgressBar" parent="UI" unique_id=841169746]
+offset_left = 49.0
+offset_top = 150.0
+offset_right = 123.0
+offset_bottom = 539.0
 fill_mode = 3
