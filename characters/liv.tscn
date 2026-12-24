@@ -3,27 +3,41 @@
 [ext_resource type="Script" uid="uid://fu26sws0fatr" path="res://scripts/liv.gd" id="1_3um7q"]
 [ext_resource type="Texture2D" uid="uid://cniney6v4wo18" path="res://assets/Fight/Liv fight1.png" id="2_idbto"]
 [ext_resource type="Texture2D" uid="uid://c7qky18hroedh" path="res://assets/Idle/Liv1.png" id="2_pxbbc"]
+[ext_resource type="Texture2D" uid="uid://bku4pstebu3s3" path="res://assets/Fall/Liv Fall1.png" id="2_sxg0x"]
 [ext_resource type="Texture2D" uid="uid://v222v6rb3nhe" path="res://assets/Fight/Liv fight2.png" id="3_6ueoj"]
 [ext_resource type="Texture2D" uid="uid://btmugqkslpyn6" path="res://assets/Idle/Liv2.png" id="3_n4ltq"]
+[ext_resource type="Texture2D" uid="uid://b5s71byhn5kei" path="res://assets/Fall/Liv Fall2.png" id="3_xqqve"]
 [ext_resource type="Texture2D" uid="uid://bptcu42lhrecy" path="res://assets/Idle/Liv3.png" id="4_b88u1"]
+[ext_resource type="Texture2D" uid="uid://xw7iydq7v5tm" path="res://assets/Fall/Liv Fall3.png" id="4_cji1q"]
 [ext_resource type="Texture2D" uid="uid://drfet3fp014t3" path="res://assets/Fight/Liv fight3.png" id="4_cod3a"]
 [ext_resource type="Texture2D" uid="uid://bqint3anw5vn2" path="res://assets/Idle/Liv4.png" id="5_fndqv"]
+[ext_resource type="Texture2D" uid="uid://dvx5qnxn2on7j" path="res://assets/Fall/Liv Fall4.png" id="5_s3prm"]
 [ext_resource type="Texture2D" uid="uid://b1j47bg8l24rs" path="res://assets/Fight/Liv fight4.png" id="5_wugps"]
 [ext_resource type="Texture2D" uid="uid://d27fdcebdn3r4" path="res://assets/Fight/Liv fight5.png" id="6_iws67"]
 [ext_resource type="Texture2D" uid="uid://dvwbuu4odgne0" path="res://assets/Idle/Liv5.png" id="6_iydk6"]
+[ext_resource type="Texture2D" uid="uid://dqcfl4ppjhggs" path="res://assets/Fall/Liv Fall5.png" id="6_oid7o"]
+[ext_resource type="Texture2D" uid="uid://frpgqe1m5qsn" path="res://assets/Fall/Liv Fall6.png" id="7_5apos"]
 [ext_resource type="Texture2D" uid="uid://qn38nqhjonql" path="res://assets/Fight/Liv fight6.png" id="7_8sse5"]
 [ext_resource type="Texture2D" uid="uid://m4kb2sh0128n" path="res://assets/Idle/Liv6.png" id="7_tb14s"]
 [ext_resource type="Texture2D" uid="uid://dcauw7nm0apje" path="res://assets/Fight/Liv fight7.png" id="8_4oer3"]
+[ext_resource type="Texture2D" uid="uid://cbr2i2io5aqub" path="res://assets/Fall/Liv Fall7.png" id="8_sqagm"]
 [ext_resource type="Texture2D" uid="uid://d162twrj0myf6" path="res://assets/Idle/Liv7.png" id="8_w5ybg"]
 [ext_resource type="Texture2D" uid="uid://j08krd02cdn7" path="res://assets/Idle/Liv8.png" id="9_a40qj"]
+[ext_resource type="Texture2D" uid="uid://bqq34lrilpfu7" path="res://assets/Fall/Liv Fall8.png" id="9_mny8r"]
 [ext_resource type="Texture2D" uid="uid://dswr6th1805ql" path="res://assets/Fight/Liv fight8.png" id="9_ouhni"]
 [ext_resource type="Texture2D" uid="uid://dmnmtfy6bbn4v" path="res://assets/Fight/Liv fight9.png" id="10_ac5sy"]
+[ext_resource type="Texture2D" uid="uid://cwtnj2jho23gy" path="res://assets/Fall/Liv Fall9.png" id="10_hp3er"]
 [ext_resource type="Texture2D" uid="uid://bckojrnq3fpkn" path="res://assets/Walk/Liv - Walk1.png" id="10_j04ea"]
+[ext_resource type="Texture2D" uid="uid://knbythga6jcl" path="res://assets/Fall/Liv Fall10.png" id="11_aj07g"]
 [ext_resource type="Texture2D" uid="uid://bj3n2xexviwh" path="res://assets/Walk/Liv - Walk2.png" id="11_idbto"]
+[ext_resource type="Texture2D" uid="uid://dtcbxq3n5rsje" path="res://assets/Fall/Liv Fall11.png" id="12_5g8uf"]
 [ext_resource type="Texture2D" uid="uid://b8d15wotpfarm" path="res://assets/Walk/Liv - Walk3.png" id="12_6ueoj"]
 [ext_resource type="Texture2D" uid="uid://bpjliw2u5gui" path="res://assets/Walk/Liv - Walk4.png" id="13_cod3a"]
+[ext_resource type="Texture2D" uid="uid://cjgkklp8xpqp3" path="res://assets/Fall/Liv Fall12.png" id="13_o5yxc"]
+[ext_resource type="Texture2D" uid="uid://bt2lb8oe1ytin" path="res://assets/Fall/Liv Fall13.png" id="14_4xnka"]
 [ext_resource type="Texture2D" uid="uid://bf0kn0p8iboe4" path="res://assets/Walk/Liv - Walk5.png" id="14_wugps"]
 [ext_resource type="Texture2D" uid="uid://b0ornmfrgg4fm" path="res://assets/Walk/Liv - Walk6.png" id="15_iws67"]
+[ext_resource type="Texture2D" uid="uid://iicernpg513s" path="res://assets/Fall/Liv Fall14.png" id="15_lccvk"]
 [ext_resource type="Texture2D" uid="uid://y80uoakblidm" path="res://assets/Walk/Liv - Walk7.png" id="16_8sse5"]
 [ext_resource type="Texture2D" uid="uid://857h0x05vvi8" path="res://assets/Walk/Liv - Walk8.png" id="17_4oer3"]
 [ext_resource type="Texture2D" uid="uid://co5hfbrgsvmhw" path="res://assets/Walk/Liv - Walk9.png" id="18_ouhni"]
@@ -31,6 +45,37 @@
 [ext_resource type="Texture2D" uid="uid://bbb0avk7cftyc" path="res://assets/Walk/Liv - Walk11.png" id="20_4wqsd"]
 [ext_resource type="Texture2D" uid="uid://8c6ntgy8ams3" path="res://assets/light.png" id="30_6ueoj"]
 [ext_resource type="Texture2D" uid="uid://b13jupwwdrowb" path="res://icon.svg" id="30_cod3a"]
+[ext_resource type="Script" uid="uid://cci58th7xlcwl" path="res://characters/contact_vision.gd" id="32_wugps"]
+[ext_resource type="Texture2D" uid="uid://ddlxigghnd4ct" path="res://assets/Fall/Livlandl.png" id="33_xqqve"]
+
+[sub_resource type="Curve" id="Curve_sxg0x"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_xqqve"]
+curve = SubResource("Curve_sxg0x")
+
+[sub_resource type="Curve" id="Curve_xqqve"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_cji1q"]
+curve = SubResource("Curve_xqqve")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_cji1q"]
+particle_flag_disable_z = true
+angle_min = -363.8
+angle_max = 348.6
+spread = 18.976
+initial_velocity_min = 78.95
+initial_velocity_max = 210.53
+angular_velocity_min = -318.32
+angular_velocity_max = 257.68
+gravity = Vector3(0, 98, 0)
+scale_min = 10.0
+scale_max = 15.0
+scale_curve = SubResource("CurveTexture_cji1q")
+alpha_curve = SubResource("CurveTexture_xqqve")
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3um7q"]
 radius = 32.0
@@ -38,6 +83,88 @@ height = 154.0
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_8vn7o"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_s3prm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_oid7o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5apos")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_sqagm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_mny8r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_hp3er")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_aj07g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_o5yxc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_4xnka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_lccvk")
+}],
+"loop": true,
+"name": &"Fall",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_sxg0x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_xqqve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_cji1q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_s3prm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_oid7o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5apos")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_sqagm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_mny8r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_hp3er")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_aj07g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_5g8uf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_o5yxc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_4xnka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_lccvk")
+}],
+"loop": false,
+"name": &"FallStart",
+"speed": 8.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("2_idbto")
@@ -101,6 +228,17 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("33_xqqve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_n4ltq")
+}],
+"loop": false,
+"name": &"Land",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("10_j04ea")
 }, {
 "duration": 1.0,
@@ -138,8 +276,57 @@ animations = [{
 "speed": 12.0
 }]
 
+[sub_resource type="Animation" id="Animation_xqqve"]
+resource_name = "Light fight"
+length = 0.56666666
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pivot/PointLight2D2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.40000004, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-9.733334, 3.0666661), Vector2(0.26666677, 11.466667), Vector2(9.200001, 0.66666603), Vector2(-9.733334, 3.0666661)]
+}
+
+[sub_resource type="Animation" id="Animation_cji1q"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pivot/PointLight2D2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-9.733334, 3.0666661)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_s3prm"]
+_data = {
+&"Light fight": SubResource("Animation_xqqve"),
+&"RESET": SubResource("Animation_cji1q")
+}
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_wugps"]
+light_mode = 1
+
 [node name="Liv" type="CharacterBody2D" unique_id=1542851913 groups=["Player"]]
 script = ExtResource("1_3um7q")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=518828087]
+position = Vector2(-22.000006, 80.00001)
+rotation = -2.3561945
+scale = Vector2(0.99999994, 0.99999994)
+amount = 10
+lifetime = 0.25
+speed_scale = 0.4
+process_material = SubResource("ParticleProcessMaterial_cji1q")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1934015947]
 position = Vector2(0, 10)
@@ -153,7 +340,17 @@ animation = &"Fight"
 frame = 8
 frame_progress = 1.0
 
+[node name="AnimationTree" type="AnimationPlayer" parent="Sprite2D" unique_id=833436816]
+libraries/ = SubResource("AnimationLibrary_s3prm")
+
 [node name="Pivot" type="Node2D" parent="Sprite2D" unique_id=641008170]
+
+[node name="PointLight2D2" type="PointLight2D" parent="Sprite2D/Pivot" unique_id=892229179]
+position = Vector2(-9.733334, 3.0666661)
+scale = Vector2(0.13333334, 0.13333334)
+color = Color(0.6313726, 0.34117648, 1, 1)
+texture = ExtResource("30_6ueoj")
+texture_scale = 0.25
 
 [node name="AttackArea" type="Area2D" parent="Sprite2D/Pivot" unique_id=1515672324]
 position = Vector2(7.947286e-08, 2.2666662)
@@ -163,8 +360,10 @@ scale = Vector2(0.13333334, 0.13333334)
 position = Vector2(65, 5.9999986)
 rotation = 0.26179934
 scale = Vector2(0.99999976, 0.99999976)
-polygon = PackedVector2Array(-64.28238, 57.60019, -85.657845, 12.599181, -96.21866, -38.405434, -54.48076, -95.14124, 20.362427, -101.73681, 22.60884, -54.71601, 27.203209, 16.522285, -1.9454613, 42.96762)
+polygon = PackedVector2Array(-50.860947, 76.78002, -85.657845, 12.599181, -96.21866, -38.405434, -54.48076, -95.14124, 20.362427, -101.73681, 22.60884, -54.71601, 27.203209, 16.522285, 21.292511, 83.32847, -28.556713, 90.47387)
 disabled = true
+
+[node name="Lamp" type="Node2D" parent="Sprite2D" unique_id=1363562434]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=955400566]
 zoom = Vector2(1.15, 1.15)
@@ -177,6 +376,7 @@ offset_bottom = 289.0
 color = Color(0.0627451, 0.0627451, 0.0627451, 0.003921569)
 
 [node name="PointLight2D" type="PointLight2D" parent="." unique_id=644906420]
+position = Vector2(-72, -3)
 texture = ExtResource("30_6ueoj")
 texture_scale = 2.5
 
@@ -198,3 +398,8 @@ offset_top = 150.0
 offset_right = 123.0
 offset_bottom = 539.0
 fill_mode = 3
+
+[node name="ContactVision" type="Node2D" parent="." unique_id=633365700]
+z_index = 4
+material = SubResource("CanvasItemMaterial_wugps")
+script = ExtResource("32_wugps")

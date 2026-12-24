@@ -1,19 +1,46 @@
 [gd_scene format=3 uid="uid://bm0djtvx6rpmp"]
 
+[ext_resource type="Texture2D" uid="uid://bry4lylr1ftrd" path="res://assets/shards.png" id="1_fit6f"]
 [ext_resource type="Script" uid="uid://dbu48b6iwfryx" path="res://pot_fx.gd" id="1_kj5j2"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_r5p2a"]
+particles_animation = true
+particles_anim_h_frames = 4
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="Curve" id="Curve_rv54v"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_amtbt"]
+curve = SubResource("Curve_rv54v")
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_pdhyf"]
 particle_flag_disable_z = true
-spread = 180.0
-initial_velocity_min = 168.42
-initial_velocity_max = 473.68
+angle_min = -318.3
+angle_max = 424.40002
+angle_curve = SubResource("CurveTexture_amtbt")
+spread = 90.0
+initial_velocity_min = 57.899998
+initial_velocity_max = 89.479996
+angular_velocity_min = -212.21
+angular_velocity_max = 189.47998
 gravity = Vector3(0, 98, 0)
-scale_min = 0.0
-scale_max = 10.5199995
+scale_min = 1.5
+scale_max = 3.5
+anim_offset_max = 1.0
 
 [node name="PotFx" type="GPUParticles2D" unique_id=462616299]
+material = SubResource("CanvasItemMaterial_r5p2a")
+rotation = -1.5707964
 emitting = false
+amount = 4
+texture = ExtResource("1_fit6f")
+lifetime = 4.0
 one_shot = true
+speed_scale = 3.0
 explosiveness = 1.0
 randomness = 1.0
 process_material = SubResource("ParticleProcessMaterial_pdhyf")

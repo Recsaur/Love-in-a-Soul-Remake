@@ -18,9 +18,10 @@ func _process(delta: float) -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("Player"):
 		print("GONE")
-		var tween = create_tween()
-		tween.tween_property(self,"position:y",position.y-100,0.1).set_trans(Tween.TRANS_BOUNCE)
-		await tween.finished
 		GameController.Soul += 25
+		var tween = create_tween().set_parallel()
+		tween.tween_property(self,"position:y",position.y-100,0.35).set_trans(Tween.TRANS_QUAD)
+		tween.tween_property(self,"modulate:a",0,0.35).set_trans(Tween.TRANS_BOUNCE)
+		await tween.finished
 		queue_free()
 	pass # Replace with function body.
